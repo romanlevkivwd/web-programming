@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="uk">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>HoopHub - Баскетбольні товари</title>
+      <link rel="stylesheet" href="globals.css" />
+      <link rel="stylesheet" href="style.css" />
+   </head>
+   <body>
+      <header class="header">
+         <div class="container">
+            <a href="#" class="logo">
+               <img src="images/basketball-ball-svgrepo-com 1.png" alt="HoopHub Logo" class="logo-img" loading="lazy" />
+            </a>
+            <nav class="navigation">
+               <a href="#top-sales">Топ продажу</a>
+               <a href="#assortment">Асортимент</a>
+               <a href="#news">Новини</a>
+               <a href="#reviews">Відгуки</a>
+            </nav>
+            <button class="burger" aria-label="Відкрити меню" aria-expanded="false" type="button" onclick="toggleMobileMenu()">
+               <span class="burger-line"></span>
+               <span class="burger-line"></span>
+               <span class="burger-line"></span>
+            </button>
+            <button class="btn btn-primary">Замовити</button>
+         </div>
+      </header>
+
+      <!-- Mobile Menu Overlay -->
+      <div class="mobile-menu-overlay" id="mobileMenuOverlay" onclick="toggleMobileMenu()"></div>
+
+      <!-- Mobile Menu -->
+      <div class="mobile-menu" id="mobileMenu">
+         <button class="mobile-menu__close" onclick="toggleMobileMenu()">
+            <span class="close-line"></span>
+            <span class="close-line"></span>
+         </button>
+         <a href="#top-sales" class="mobile-menu__item">Топ продажу</a>
+         <a href="#assortment" class="mobile-menu__item">Асортимент</a>
+         <a href="#news" class="mobile-menu__item">Новини</a>
+         <a href="#reviews" class="mobile-menu__item">Відгуки</a>
+         <div class="mobile-menu__cta">
+            <button class="btn btn-primary">Замовити</button>
+         </div>
+      </div>
+
+      <main>
+         <section class="hero">
+            <video class="hero-video" autoplay muted loop playsinline>
+               <source src="videos/basketball-video.mp4" type="video/mp4">
+            </video>
+            <h1>HoopHub</h1>
+            <p>кросівки & м'ячі</p>
+            <button class="btn btn-primary">Замовити</button>
+         </section>
+
+         <section id="top-sales" class="top-sales">
+            <div class="container content-grid">
+               <div class="product-image">
+                  <img src="images/top_sales.png" alt="Nike Dominate Pick" loading="lazy" />
+               </div>
+               <div class="top-sales-text">
+                  <h2>Топ продажу</h2>
+                  <h3>Nike Dominate Pick</h3>
+                  <p>
+                     Ігровий баскетбольний м'яч розміру №7 з глибокими каналами й надійним зчепленням. Зносостійка композитна шкіра
+                     забезпечує контроль і чіткий відскок як у залі, так і на вулиці
+                  </p>
+                  <div class="specs">
+                     <p>
+                        Матеріали: композитна шкіра (PU), бутилова камера, нейлоновий корд.<br />
+                        Розмір/вага: №7 (29.5"), 600–650 г.<br />
+                        Покриття: паркет / гума / асфальт (indoor/outdoor).<br />
+                        Гарантія: 12 місяців.
+                     </p>
+                  </div>
+                  <div class="product-image-inline">
+                     <img src="images/top_sales.png" alt="Nike Dominate Pick" loading="lazy" />
+                  </div>
+                  <button class="btn btn-primary">Замовити</button>
+               </div>
+            </div>
+         </section>
+
+         <section id="assortment" class="assortment">
+            <div class="container">
+               <h2>Асортимент</h2>
+               <div class="assortment-grid">
+                  <div class="product-card">
+                     <img src="images/ball.jpg" alt="М'ячі" loading="lazy" />
+                     <p>М'ячі</p>
+                  </div>
+                  <div class="product-card">
+                     <img src="images/trainers.jpg" alt="Кросівки" loading="lazy" />
+                     <p>Кросівки</p>
+                  </div>
+                  <div class="product-card">
+                     <img src="images/equipment.jpg" alt="Екіпірування" loading="lazy" />
+                     <p>Екіпірування</p>
+                  </div>
+               </div>
+            </div>
+         </section>
+
+         <section id="news" class="news">
+            <div class="container">
+               <h2>Новини</h2>
+               <div class="news-list">
+                  <div class="news-item">
+                     <p>Євроліга дозволила відновити проведення матчів в Ізраїлі з 1 грудня</p>
+                  </div>
+                  <div class="news-item">
+                     <p>Збірну Чорногорії очолив фахівець з пристойним досвідом роботи в Суперлізі</p>
+                  </div>
+                  <div class="news-item">
+                     <p>"Оклахома" приймає "Х'юстон", "Лейкерс" проти "Голден Стейт": прев'ю матчів-відкриття сезону НБА 22 жовтня</p>
+                  </div>
+                  <div class="news-item">
+                     <p>Кевін Дюрант відреагував на критику свого нового контракту, завдяки якому став найоплачуванішим гравцем всіх часів НБА</p>
+                  </div>
+               </div>
+            </div>
+         </section>
+
+         <section id="reviews" class="reviews">
+            <div class="container">
+               <h2>Відгуки</h2>
+               <div class="reviews-grid">
+                  <div class="review-card">
+                     <div class="review-header">
+                        <div class="review-avatar">ДМ</div>
+                        <div class="review-author">
+                           <h4>Дмитро Мельник</h4>
+                           <div class="review-rating">★★★★★</div>
+                        </div>
+                     </div>
+                     <p class="review-text">
+                        Замовляв м'яч і наколінники — прийшло за два дні, все оригінал, пакування на рівні. Консультант підказав
+                        тиск підкачки та підібрав розмір №7 під мою руку
+                     </p>
+                  </div>
+
+                  <div class="review-card">
+                     <div class="review-header">
+                        <div class="review-avatar">ОК</div>
+                        <div class="review-author">
+                           <h4>Олександр Коваль</h4>
+                           <div class="review-rating">★★★★★</div>
+                        </div>
+                     </div>
+                     <p class="review-text">
+                        Купив кроси для залу та форму. Якість супер, але розмірна сітка трохи маломірить — довелось міняти.
+                        Обмін оформили без нервів за 10 хв, сервіс — чіткий
+                     </p>
+                  </div>
+
+                  <div class="review-card">
+                     <div class="review-header">
+                        <div class="review-avatar">АП</div>
+                        <div class="review-author">
+                           <h4>Андрій Петренко</h4>
+                           <div class="review-rating">★★★★★</div>
+                        </div>
+                     </div>
+                     <p class="review-text">
+                        Брав захист на коліна й еластичний тейп для тренувань. Ціни адекватні, є і бюджет, і топові бренди.
+                        Окремий плюс за фільтри
+                     </p>
+                  </div>
+
+                  <div class="review-card">
+                     <div class="review-header">
+                        <div class="review-avatar">ІС</div>
+                        <div class="review-author">
+                           <h4>Ігор Савченко</h4>
+                           <div class="review-rating">★★★★☆</div>
+                        </div>
+                     </div>
+                     <p class="review-text">
+                        Доставку затримали на один день, але менеджер попередив і надіслав знижку в компенсацію. М'яч хороший,
+                        канали глибокі, зчеплення класне
+                     </p>
+                  </div>
+               </div>
+            </div>
+         </section>
+      </main>
+
+      <footer class="footer">
+         <div class="container footer-grid">
+            <div class="footer-item footer-logo">
+               <img src="images/basketball-ball-svgrepo-com 1.png" alt="HoopHub" />
+            </div>
+
+            <div class="footer-item footer-links">
+               <a href="#top-sales">Топ продажу</a>
+               <a href="#assortment">Асортимент</a>
+               <a href="#news">Новини</a>
+               <a href="#reviews">Відгуки</a>
+            </div>
+
+            <div class="footer-item footer-contacts">
+               <p>+38 (067) 64 38 883</p>
+               <p>hoophub@gmail.com</p>
+            </div>
+
+            <div class="footer-item footer-social">
+               <a href="#" class="social-link">
+                  <img src="images/twitter.png" alt="Twitter" />
+               </a>
+               <a href="#" class="social-link">
+                  <img src="images/facebook.png" alt="Facebook" />
+               </a>
+               <a href="#" class="social-link">
+                  <img src="images/inst.png" alt="Instagram" />
+               </a>
+            </div>
+         </div>
+      </footer>
+
+      <script>
+         function toggleMobileMenu() {
+            const mobileMenu = document.getElementById("mobileMenu");
+            const overlay = document.getElementById("mobileMenuOverlay");
+            const burger = document.querySelector(".burger");
+            const body = document.body;
+            
+            mobileMenu.classList.toggle("mobile-menu--active");
+            overlay.classList.toggle("mobile-menu-overlay--active");
+            burger.classList.toggle("active");
+            body.classList.toggle("no-scroll");
+         }
+
+         // Закриваємо меню при кліку на посилання
+         document.querySelectorAll('.mobile-menu__item').forEach(item => {
+            item.addEventListener('click', () => {
+               toggleMobileMenu();
+            });
+         });
+      </script>
+   </body>
+</html>
