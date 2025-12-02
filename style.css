@@ -51,7 +51,7 @@ body {
 }
 
 .navigation a {
-   margin: 0 25px;
+   margin: 0 16px;
    text-decoration: none;
    color: var(--text-color);
    font-size: 18px;
@@ -226,7 +226,7 @@ body {
    padding: 20px;
 }
 
-/* HERE */
+/* Video bg */
 .hero-video {
    position: absolute;
    top: 0;
@@ -285,7 +285,6 @@ section {
    max-width: 391px;
    height: auto;
    border-radius: 10px;
-   /* transform: rotate(90deg); */
 }
 
 .product-image-inline { display: none; }
@@ -360,6 +359,68 @@ section {
    margin-top: 15px;
 }
 
+/* ====== PRICING ====== */
+.pricing {
+   background-color: var(--background-light);
+   padding: 60px 0;
+}
+
+.pricing h2 {
+   font-size: 36px;
+   margin-bottom: 32px;
+   text-align: center;
+}
+
+.pricing-grid {
+   display: flex;
+   gap: 32px;
+   align-items: stretch;
+}
+
+.pricing-card {
+   flex: 1;
+   background-color: #ffffff;
+   border-radius: 20px;
+   padding: 28px 22px;
+   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+   transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+   text-align: left;
+}
+
+.pricing-card h3 {
+   font-size: 22px;
+   margin-bottom: 10px;
+}
+
+.pricing-price {
+   font-size: 24px;
+   margin-bottom: 16px;
+}
+
+.pricing-list {
+   list-style: none;
+   padding-left: 0;
+   margin: 0;
+   font-family: "Rounded Mplus 1c", Helvetica, sans-serif;
+   font-weight: 400;
+   font-size: 15px;
+   line-height: 1.6;
+}
+
+.pricing-list li + li {
+   margin-top: 6px;
+}
+
+.pricing-card--highlight {
+   border: 2px solid var(--secondary-color);
+}
+
+.pricing-card:hover {
+   background-color: var(--background-accent); /* <- головна вимога: фон міняється при ховері */
+   transform: translateY(-4px);
+   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
 .news {
    background-color: var(--background-light);
 }
@@ -367,6 +428,7 @@ section {
 .news h2 {
    font-size: 36px;
    margin-bottom: 30px;
+   text-align: center;
 }
 
 .news-list {
@@ -416,7 +478,6 @@ section {
       padding: 0 40px;
    }
 
-   /* Адаптивні фонові зображення */
    .hero {
       background-size: cover;
       background-position: center;
@@ -467,22 +528,6 @@ section {
       padding: 0 24px;
    }
 
-   /* Адаптивні фонові зображення */
-   .hero {
-      background-size: cover;
-      background-position: center;
-   }
-
-   .assortment {
-      background-size: cover;
-      background-position: center;
-   }
-
-   .reviews::before {
-      background-size: cover;
-      background-position: center;
-   }
-
    .header {
       background: transparent;
       padding: 12px 0;
@@ -521,7 +566,7 @@ section {
       min-height: 420px;
       padding: 30px 20px;
    }
-/* HERE */
+
    .hero-video {
       display: none;
    }
@@ -604,6 +649,10 @@ section {
       font-size: 20px;
    }
 
+   .pricing-grid {
+      flex-direction: column;
+   }
+
    .news h2 {
       font-size: 28px;
    }
@@ -667,22 +716,6 @@ section {
 @media (max-width: 480px) {
    .container {
       padding: 0 16px;
-   }
-
-   /* Адаптивні фонові зображення */
-   .hero {
-      background-size: cover;
-      background-position: center;
-   }
-
-   .assortment {
-      background-size: cover;
-      background-position: center;
-   }
-
-   .reviews::before {
-      background-size: cover;
-      background-position: center;
    }
 
    .content-grid {
@@ -849,4 +882,132 @@ section {
 }
 .footer-social img:hover {
    opacity: 0.7;
+}
+
+/* ====== КОНТАКТИ ====== */
+.contacts {
+   background-color: var(--background-accent);
+   padding: 60px 0;
+}
+
+.contacts h2 {
+   font-size: 36px;
+   margin-bottom: 30px;
+   text-align: center;
+}
+
+.contacts-grid {
+   display: flex;
+   gap: 40px;
+   align-items: flex-start;
+}
+
+.contacts-info {
+   flex: 1;
+   font-size: 16px;
+   line-height: 1.6;
+}
+
+.contacts-info p + p {
+   margin-top: 8px;
+}
+
+.contact-form {
+   flex: 1;
+   background-color: #ffffff;
+   border-radius: 20px;
+   padding: 30px 24px;
+   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form fieldset {
+   border: 1px solid #dddddd;
+   border-radius: 16px;
+   padding: 20px 18px;
+}
+
+.contact-form legend {
+   padding: 0 10px;
+   font-size: 18px;
+   font-weight: 700;
+}
+
+.form-group {
+   display: flex;
+   flex-direction: column;
+   gap: 8px;
+   margin-bottom: 16px;
+}
+
+.form-group label,
+.form-label {
+   font-size: 14px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form textarea {
+   width: 100%;
+   padding: 10px 12px;
+   border-radius: 10px;
+   border: 1px solid #cccccc;
+   font-family: inherit;
+   font-size: 14px;
+   background-color: #fafafa;
+}
+
+.contact-form textarea {
+   resize: vertical;
+   min-height: 100px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+   outline: none;
+   border-color: var(--secondary-color);
+   box-shadow: 0 0 0 2px rgba(112, 67, 47, 0.15);
+   background-color: #ffffff;
+}
+
+.form-options {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 10px 16px;
+}
+
+.form-options label {
+   display: inline-flex;
+   align-items: center;
+   gap: 6px;
+   font-size: 14px;
+}
+
+.checkbox-label {
+   display: inline-flex;
+   align-items: center;
+   gap: 8px;
+   font-size: 14px;
+}
+
+.contact-submit {
+   margin-top: 6px;
+}
+
+/* Ховер для кнопки submit */
+.contact-submit:hover {
+   background-color: var(--secondary-color);
+   border-color: var(--secondary-color);
+   color: var(--text-light);
+}
+
+/* Адаптив для контактів */
+@media (max-width: 768px) {
+   .contacts-grid {
+      flex-direction: column;
+   }
+
+   .contact-form {
+      padding: 24px 18px;
+   }
 }
